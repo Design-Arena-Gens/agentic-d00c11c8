@@ -1,0 +1,44 @@
+.promo {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin: 3rem auto;
+}
+
+.promo__card {
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(30, 64, 175, 0.08));
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: var(--text-primary);
+  min-height: 180px;
+  display: grid;
+  align-content: space-between;
+}
+
+.theme-light .promo__card {
+  background: linear-gradient(
+    135deg,
+    rgba(191, 219, 254, 0.6),
+    rgba(147, 197, 253, 0.4)
+  );
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.promo__card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.7rem;
+}
+
+.promo__card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.1rem;
+}
+
+.promo__card span {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-secondary);
+}

@@ -1,0 +1,33 @@
+.stats-strip {
+  margin: 2rem 0 3rem;
+}
+
+.stats-strip__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+  border-radius: 1.5rem;
+  background: rgba(15, 23, 42, 0.8);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.theme-light .stats-strip__grid {
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--text-primary);
+  border-color: rgba(37, 99, 235, 0.18);
+}
+
+.stats-strip__grid strong {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.stats-strip__grid span {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}

@@ -1,0 +1,16 @@
+.featured-products {
+  margin: 3rem auto;
+}
+
+.featured-products header {
+  margin-bottom: 1.5rem;
+}
+
+.featured-products h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.featured-products p {
+  color: var(--text-muted);
+}
